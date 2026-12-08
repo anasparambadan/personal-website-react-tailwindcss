@@ -7,7 +7,7 @@ import navbar5 from '../assets/portfolio/navbar5.png'
 import navbar6 from '../assets/portfolio/navbar6.png'
 import navbar7 from '../assets/portfolio/navbar7.png'
 import navbar8 from '../assets/portfolio/navbar8.png'
-import navbar from '../assets/portfolio/navbar9.png'
+import navbar9 from '../assets/portfolio/navbar9.png'
 
 
 const Portfolio = () => {
