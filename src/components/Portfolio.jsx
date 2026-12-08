@@ -47,6 +47,7 @@ const Portfolio = () => {
             link:"https://github.com/anasparambadan/smart-desk",
             demo:"https://smartdesk-55o.pages.dev/",
             name:"Admin Dashboard" 
+        },
         {
             id: 3,
             src: navbar3,
