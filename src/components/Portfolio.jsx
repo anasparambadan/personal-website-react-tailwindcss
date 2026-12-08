@@ -27,6 +27,13 @@ const Portfolio = () => {
             demo:"https://www.fauxmen.store/",
             name:"Fauxmen - Ecommerce website"
         },
+          {
+            id: 9,
+            src: navbar9,
+            link:"https://github.com/anasparambadan/smart-desk",
+            demo:"https://smartdesk-55o.pages.dev/",
+            name:"Smart Desk services" 
+        },
         {
             id: 7,
             src: navbar7,
@@ -41,13 +48,7 @@ const Portfolio = () => {
             demo:"https://admin-dashboard-gpfb.onrender.com",
             name:"Admin Dashboard"
         },
-        {
-            id: 9,
-            src: navbar9,
-            link:"https://github.com/anasparambadan/smart-desk",
-            demo:"https://smartdesk-55o.pages.dev/",
-            name:"Admin Dashboard" 
-        },
+      
         {
             id: 3,
             src: navbar3,
