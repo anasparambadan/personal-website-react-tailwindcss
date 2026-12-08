@@ -7,6 +7,7 @@ import navbar5 from '../assets/portfolio/navbar5.png'
 import navbar6 from '../assets/portfolio/navbar6.png'
 import navbar7 from '../assets/portfolio/navbar7.png'
 import navbar8 from '../assets/portfolio/navbar8.png'
+import navbar from '../assets/portfolio/navbar9.png'
 
 
 const Portfolio = () => {
@@ -26,6 +27,26 @@ const Portfolio = () => {
             demo:"https://www.fauxmen.store/",
             name:"Fauxmen - Ecommerce website"
         },
+        {
+            id: 7,
+            src: navbar7,
+            link:"https://github.com/anasparambadan/promptpedia-nextjs",
+            demo:"https://promptpedia-nextjs.vercel.app/",
+            name:"Promptpedia"
+        },
+        {
+            id: 8,
+            src: navbar8,
+            link:"https://github.com/anasparambadan/admin-dashboard",
+            demo:"https://admin-dashboard-gpfb.onrender.com",
+            name:"Admin Dashboard"
+        },
+        {
+            id: 9,
+            src: navbar9,
+            link:"https://github.com/anasparambadan/smart-desk",
+            demo:"https://smartdesk-55o.pages.dev/",
+            name:"Admin Dashboard" 
         {
             id: 3,
             src: navbar3,
@@ -55,20 +76,7 @@ const Portfolio = () => {
             demo:"https://scheduletodo.netlify.app/",
             name:"Todo-list"
         },
-        {
-            id: 7,
-            src: navbar7,
-            link:"https://github.com/anasparambadan/promptpedia-nextjs",
-            demo:"https://promptpedia-nextjs.vercel.app/",
-            name:"Promptpedia"
-        },
-        {
-            id: 8,
-            src: navbar8,
-            link:"https://github.com/anasparambadan/admin-dashboard",
-            demo:"https://admin-dashboard-gpfb.onrender.com",
-            name:"Admin Dashboard"
-        },
+        
     ]
 
 
